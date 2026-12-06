@@ -24,8 +24,6 @@ I build products end to end: the AI reasoning, the backend, the interface, and s
 - **Embedded and mobile.** ESP32 firmware with offline Web Serial dashboards, and a native Kotlin Android launcher.
 - **Hackathons.** Vibe2Ship 2026, IMPACTX 2026, Smart India Hackathon.
 
-> My rule: never fake capability. If something is simulated, the interface says so.
-
 <br/>
 
 ## Tech Stack
